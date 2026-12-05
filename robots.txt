@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# AI 抓取：页面正文是纯 HTML，允许直接引用。
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Bytespider
+Allow: /
+
+Sitemap: https://jerry-halo2026.github.io/geo-site-demo-smoke/sitemap.xml
